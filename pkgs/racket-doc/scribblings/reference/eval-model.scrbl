@@ -76,6 +76,11 @@ Thus, the specification of each syntactic form specifies how (some of)
 its sub-expressions are evaluated and then how the results are
 combined to reduce the form away.
 
+An ordinary procedure application evaluates its procedure expression
+first, then its argument expressions from left to right, before
+calling the procedure. This order is specified by @racket[#%app];
+other syntactic forms specify their own evaluation order.
+
 The @deftech{dynamic extent} of an expression is the sequence of
 evaluation steps during which the expression contains the @tech{redex}.
 
